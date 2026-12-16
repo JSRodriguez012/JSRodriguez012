@@ -23,7 +23,7 @@ Mi experiencia en el ámbito comercial me ha permitido comprender el valor que u
 
 Mi objetivo es seguir creciendo como desarrollador Frontend, creando soluciones web que aporten valor real a las personas y a las empresas.
 
-Me interesa participar en proyectos que representen nuevos desafíos para cada vez fortalecer mas mis conocimientos y aplicar las buenas prácticas del desarrollo para construir productos digitales cada vez más eficientes.
+Me interesa participar en proyectos que representen nuevos desafíos para cada vez fortalecer más mis conocimientos y aplicar las buenas prácticas del desarrollo para construir productos digitales cada vez más eficientes.
 
 
 
