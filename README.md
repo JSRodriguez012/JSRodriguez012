@@ -47,7 +47,7 @@ Actualmente, mi enfoque principal está en las siguientes tecnologías:
 
 
 
-También tengo conocimientos de la siguiente herramientas de gestión y colaboración, que complementan mi proceso de desarrollo de proyectos:
+También tengo conocimientos de la siguiente herramienta de gestión y colaboración, que complementa mi proceso de desarrollo de proyectos:
 
 ![Static Badge](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 
