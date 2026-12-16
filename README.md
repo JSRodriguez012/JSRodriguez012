@@ -67,6 +67,7 @@ Puedes revisar el proyecto en el siguiente enlace: [Explorar Vesta](https://proy
 También se puede revisar el Repositorio de Vesta con el siguiente enlace: [Ver código en GitHub](https://github.com/appvestapf/Proyecto-Final-Grupo-2)
 
 
+<br>
 
 <br>
 
