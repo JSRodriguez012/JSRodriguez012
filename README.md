@@ -52,13 +52,12 @@ También tengo conocimientos de herramientas de gestión y colaboración como Ji
 
 Las tecnologías y habilidades mencionadas anteriormente se pueden ver aplicadas en Vesta, una plataforma web inmobiliaria enfocada en centralizar y simplificar el alquiler de propiedades temporarias y permanentes en Latinoamérica. En este proyecto participé como desarrollador Frontend para construir interfaces intuitivas que permiten a los usuarios explorar catálogos, agendar visitas y gestionar alquileres, entre otras funcionalidades.
 
-Puedes revisar el proyecto en el siguiente enlace: https://proyecto-final-grupo-2.vercel.app/
+Puedes revisar el proyecto en el siguiente enlace: [Explorar Vesta](https://proyecto-final-grupo-2.vercel.app/)
 
 
-También se puede revisar el Repositorio de Vesta con el siguiente enlace: https://github.com/appvestapf/Proyecto-Final-Grupo-2
+También se puede revisar el Repositorio de Vesta con el siguiente enlace: [Ver código en GitHub] (https://github.com/appvestapf/Proyecto-Final-Grupo-2)
 
-* **Demo en vivo:** [Explorar Vesta](https://proyecto-final-grupo-2.vercel.app/)
-* **Repositorio:** [Ver código en GitHub](https://github.com)
+
 
 
 
