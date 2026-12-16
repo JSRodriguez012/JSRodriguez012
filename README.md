@@ -51,7 +51,7 @@ Me interesa participar en proyectos que representen nuevos desafíos para cada v
 ![GitHub](https://shields.io)
 
     
-
+https://img.shields.io/badge/javascript-yellow
 
 
 ### ¿Qué tecnologías uso?
