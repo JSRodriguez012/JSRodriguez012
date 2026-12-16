@@ -55,7 +55,7 @@ Las tecnologías y habilidades mencionadas anteriormente se pueden ver aplicadas
 Puedes revisar el proyecto en el siguiente enlace: [Explorar Vesta](https://proyecto-final-grupo-2.vercel.app/)
 
 
-También se puede revisar el Repositorio de Vesta con el siguiente enlace: [Ver código en GitHub] (https://github.com/appvestapf/Proyecto-Final-Grupo-2)
+También se puede revisar el Repositorio de Vesta con el siguiente enlace: [Ver código en GitHub](https://github.com/appvestapf/Proyecto-Final-Grupo-2)
 
 
 
