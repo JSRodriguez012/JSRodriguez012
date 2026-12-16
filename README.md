@@ -43,7 +43,7 @@ Me interesa participar en proyectos que representen nuevos desafíos para cada v
 
 
     
-    ![JavaScript](https://shields.io)
+![JavaScript]([https://shields.io](https://img.shields.io/badge/javascript-yellow))
 ![TypeScript](https://shields.io)
 ![React](https://shields.io)
 ![Next.js](https://shields.io)
@@ -51,7 +51,7 @@ Me interesa participar en proyectos que representen nuevos desafíos para cada v
 ![GitHub](https://shields.io)
 
     
-https://img.shields.io/badge/javascript-yellow
+
 
 
 ### ¿Qué tecnologías uso?
