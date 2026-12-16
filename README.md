@@ -43,6 +43,7 @@ Me interesa participar en proyectos que representen nuevos desafíos para cada v
 
  ![Static Badge](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
+![Static Badge](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 
 
 También tengo conocimientos de herramientas de gestión y colaboración como Jira, que complementan mi proceso de aprendizaje y desarrollo de proyectos.
