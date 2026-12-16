@@ -55,8 +55,10 @@ Las tecnologías y habilidades mencionadas anteriormente se pueden ver aplicadas
 Puedes revisar el proyecto en el siguiente enlace: https://proyecto-final-grupo-2.vercel.app/
 
 
-Tambien se puede revisar el Repositorio de Vesta con el siguiente enlace: https://github.com/appvestapf/Proyecto-Final-Grupo-2
+También se puede revisar el Repositorio de Vesta con el siguiente enlace: https://github.com/appvestapf/Proyecto-Final-Grupo-2
 
+* **Demo en vivo:** [Explorar Vesta](https://proyecto-final-grupo-2.vercel.app/)
+* **Repositorio:** [Ver código en GitHub](https://github.com)
 
 
 
@@ -66,7 +68,7 @@ Si consideras que estas habilidades pueden alcanzar o superar las expectativas d
 Estoy abierto a conocer nuevos proyectos, colaborar con equipos de desarrollo y explorar oportunidades profesionales en las que pueda aportar mis habilidades técnicas, mi experiencia bilingüe y mi compromiso con los resultados.
 
 
-Correo electrónico: sebastianrg012@gmail.com
+**Correo electrónico:** sebastianrg012@gmail.com
 
 
-LinkedIn: https://www.linkedin.com/in/sebasti%C3%A1n-rodr%C3%ADguez-63b071262/
+**LinkedIn:** [Sebastián Rodríguez](https://www.linkedin.com/in/sebasti%C3%A1n-rodr%C3%ADguez-63b071262/)
