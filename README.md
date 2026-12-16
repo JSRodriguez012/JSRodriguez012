@@ -74,7 +74,11 @@ También se puede revisar el Repositorio de Vesta con el siguiente enlace: [Ver 
 
 ### Si consideras que estas habilidades pueden alcanzar o superar las expectativas de tus proyectos, no dudes en contactarme!
 
+<br>
+
 Estoy abierto a conocer nuevos proyectos, colaborar con equipos de desarrollo y explorar oportunidades profesionales en las que pueda aportar mis habilidades técnicas, mi experiencia bilingüe y mi compromiso con los resultados.
+
+<br>
 
 
 **Correo electrónico:** sebastianrg012@gmail.com
