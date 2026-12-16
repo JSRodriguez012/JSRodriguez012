@@ -37,7 +37,7 @@ Actualmente, mi enfoque principal está en las siguientes tecnologías:
 
     TypeScript
 
-    React
+   ![React](https://shields.io) React
 
     Next.js
 
