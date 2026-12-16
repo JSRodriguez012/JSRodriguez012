@@ -41,30 +41,7 @@ Me interesa participar en proyectos que representen nuevos desafíos para cada v
 
     Git y GitHub
 
-
-    
-![Static Badge](https://img.shields.io/badge/javascript-yellow)
-
-![TypeScript](https://shields.io)
-![React](https://shields.io)
-![Next.js](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-
-    
-
-
-
-### ¿Qué tecnologías uso?
-
-Actualmente, mi enfoque principal está en las siguientes tecnologías:
-
-![JavaScript](https://shields.io)
-![TypeScript](https://shields.io)
-![React](https://shields.io)
-![Next.js](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
+![Static Badge](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 
 
