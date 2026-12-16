@@ -33,7 +33,7 @@ Me interesa participar en proyectos que representen nuevos desafíos para cada v
 
 Actualmente, mi enfoque principal está en las siguientes tecnologías:
 
-    https://img.shields.io/badge/logo-javascript-blue?logo=javascript JavaScript
+    ![JavaScript]([https://shields.io](https://img.shields.io/badge/logo-javascript-blue?logo=javascript)) JavaScript
 
     TypeScript
 
