@@ -3,14 +3,14 @@
 
 
 
-###¿Quién soy?
+### ¿Quién soy?
 
 Soy una persona disciplinada, analítica y orientada a resultados, con una gran capacidad de adaptación y aprendizaje. Me caracterizo por asumir nuevos retos con responsabilidad, entusiasmo y una mentalidad enfocada en la mejora continua.
 
 Cuento con más de 6 años de experiencia en comunicación bilingüe (inglés y español), atención al cliente y entornos comerciales internacionales, donde he desarrollado habilidades para comprender necesidades y comunicar soluciones.
 
 
-###¿Qué hago?
+### ¿Qué hago?
 
 Actualmente, enfoco gran parte de mi tiempo en combinar mis habilidades analíticas y de resolución de problemas con la construcción de webs.
 
@@ -19,7 +19,7 @@ Mi experiencia en el ámbito comercial me ha permitido comprender el valor que u
 
 
 
-###¿A dónde me dirijo?
+### ¿A dónde me dirijo?
 
 Mi objetivo es seguir creciendo como desarrollador Frontend, creando soluciones web que aporten valor real a las personas y a las empresas.
 
@@ -27,7 +27,7 @@ Me interesa participar en proyectos que representen nuevos desafíos para cada v
 
 
 
-###¿Qué tecnologías uso?
+### ¿Qué tecnologías uso?
 
 Actualmente, mi enfoque principal está en las siguientes tecnologías:
 
