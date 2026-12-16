@@ -48,8 +48,15 @@ Actualmente, mi enfoque principal está en las siguientes tecnologías:
 También tengo conocimientos de herramientas de gestión y colaboración como Jira, que complementan mi proceso de aprendizaje y desarrollo de proyectos.
 
 
+Las tecnologías y habilidades mencionadas anteriormente se pueden ver aplicadas en Vesta, una plataforma web inmobiliaria enfocada en centralizar y simplificar el alquiler de propiedades temporarias y permanentes en Latinoamérica. En este proyecto participé como desarrollador Frontend para construir interfaces intuitivas que permiten a los usuarios explorar catálogos, agendar visitas y gestionar alquileres, entre otras funcionalidades.
 
-¡No dudes en contactarme!
+Puedes revisar el proyecto en el siguiente enlace: https://proyecto-final-grupo-2.vercel.app/
+
+
+
+
+
+Si consideras que estas habilidades pueden alcanzar o superar las expectativas de tus proyectoa, no dudes en contactarme!
 
 Estoy abierto a conocer nuevos proyectos, colaborar con equipos de desarrollo y explorar oportunidades profesionales en las que pueda aportar mis habilidades técnicas, mi experiencia bilingüe y mi compromiso con los resultados.
 
