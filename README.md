@@ -47,9 +47,9 @@ Actualmente, mi enfoque principal está en las siguientes tecnologías:
 
 
 
-También tengo conocimientos de herramientas de gestión y colaboración como Jira, que complementan mi proceso de aprendizaje y desarrollo de proyectos.
+También tengo conocimientos de herramientas de gestión y colaboración como ![Static Badge](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white), que complementan mi proceso de aprendizaje y desarrollo de proyectos.
 
-![Static Badge](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+
 
 
 Las tecnologías y habilidades mencionadas anteriormente se pueden ver aplicadas en Vesta, una plataforma web inmobiliaria enfocada en centralizar y simplificar el alquiler de propiedades temporarias y permanentes en Latinoamérica. En este proyecto participé como desarrollador Frontend para construir interfaces intuitivas que permiten a los usuarios explorar catálogos, agendar visitas y gestionar alquileres, entre otras funcionalidades.
