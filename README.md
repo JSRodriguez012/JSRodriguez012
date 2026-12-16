@@ -55,4 +55,6 @@ Estoy abierto a conocer nuevos proyectos, colaborar con equipos de desarrollo y 
 
 
 Correo electrónico: sebastianrg012@gmail.com
+
+
 LinkedIn: https://www.linkedin.com/in/sebasti%C3%A1n-rodr%C3%ADguez-63b071262/
