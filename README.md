@@ -1,9 +1,9 @@
-### ¡Hola! Soy Sebastián Rodríguez 👋
+## ¡Hola! Soy Sebastián Rodríguez 👋
 
 
 
 
-## ¿Quién soy?
+### ¿Quién soy?
 
 Soy una persona disciplinada, analítica y orientada a resultados, con una gran capacidad de adaptación y aprendizaje. Me caracterizo por asumir nuevos retos con responsabilidad, entusiasmo y una mentalidad enfocada en la mejora continua.
 
