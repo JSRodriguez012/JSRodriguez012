@@ -29,7 +29,7 @@ Me interesa participar en proyectos que representen nuevos desafíos para cada v
 
 
 
-¿Qué tecnologías uso?Actualmente, mi enfoque principal está en las siguientes tecnologías:
+### ¿Qué tecnologías uso?Actualmente, mi enfoque principal está en las siguientes tecnologías:
 
     JavaScript
 
@@ -51,7 +51,20 @@ Me interesa participar en proyectos que representen nuevos desafíos para cada v
 ![GitHub](https://shields.io)
 
     
-    
+
+
+
+### ¿Qué tecnologías uso?
+
+Actualmente, mi enfoque principal está en las siguientes tecnologías:
+
+![JavaScript](https://shields.io)
+![TypeScript](https://shields.io)
+![React](https://shields.io)
+![Next.js](https://shields.io)
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+
 
 
 También tengo conocimientos de herramientas de gestión y colaboración como Jira, que complementan mi proceso de aprendizaje y desarrollo de proyectos.
