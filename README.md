@@ -1,6 +1,7 @@
 ## ¡Hola! Soy Sebastián Rodríguez 👋
 
 
+<br>
 
 
 ### ¿Quién soy?
@@ -9,6 +10,7 @@ Soy una persona disciplinada, analítica y orientada a resultados, con una gran 
 
 Cuento con más de 6 años de experiencia en comunicación bilingüe (inglés y español), atención al cliente y entornos comerciales internacionales, donde he desarrollado habilidades para comprender necesidades y comunicar soluciones.
 
+<br>
 
 ### ¿Qué hago?
 
@@ -17,6 +19,7 @@ Actualmente, enfoco gran parte de mi tiempo en combinar mis habilidades analíti
 Mi experiencia en el ámbito comercial me ha permitido comprender el valor que una buena presencia digital puede aportar a una empresa y cómo la tecnología puede contribuir a mejorar la experiencia de los usuarios y alcanzar objetivos de negocio.
 
 
+<br>
 
 
 ### ¿A dónde me dirijo?
@@ -26,6 +29,7 @@ Mi objetivo es seguir creciendo como desarrollador Frontend, creando soluciones 
 Me interesa participar en proyectos que representen nuevos desafíos para cada vez fortalecer más mis conocimientos y aplicar las buenas prácticas del desarrollo para construir productos digitales cada vez más eficientes.
 
 
+<br>
 
 ### ¿Qué tecnologías uso?
 
@@ -52,6 +56,7 @@ También tengo conocimientos de la siguiente herramienta de gestión y colaborac
 ![Static Badge](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 
 
+<br>
 
 
 Las tecnologías y habilidades mencionadas anteriormente se pueden ver aplicadas en Vesta, una plataforma web inmobiliaria enfocada en centralizar y simplificar el alquiler de propiedades temporarias y permanentes en Latinoamérica. En este proyecto participé como desarrollador Frontend para construir interfaces intuitivas que permiten a los usuarios explorar catálogos, agendar visitas y gestionar alquileres, entre otras funcionalidades.
@@ -64,6 +69,7 @@ También se puede revisar el Repositorio de Vesta con el siguiente enlace: [Ver 
 
 
 
+<br>
 
 
 ### Si consideras que estas habilidades pueden alcanzar o superar las expectativas de tus proyectos, no dudes en contactarme!
