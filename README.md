@@ -53,7 +53,7 @@ Las tecnologías y habilidades mencionadas anteriormente se pueden ver aplicadas
 Puedes revisar el proyecto en el siguiente enlace: https://proyecto-final-grupo-2.vercel.app/
 
 
-Tambien se puede revisar el demo de Vesta con erl siguiente enlace: https://proyecto-final-grupo-2.vercel.app/
+Tambien se puede revisar el Repositorio de Vesta con erl siguiente enlace: [https://proyecto-final-grupo-2.vercel.app/](https://github.com/appvestapf/Proyecto-Final-Grupo-2)
 
 
 
