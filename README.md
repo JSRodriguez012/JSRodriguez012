@@ -12,7 +12,7 @@ Cuento con más de 6 años de experiencia en comunicación bilingüe (inglés y 
 
 ¿Qué hago?
 
-Actualmente, enfoco mi gran parte de mi tiempo en combinando mis habilidades analíticas y de resolución de problemas con la construcción de webs.
+Actualmente, enfoco gran parte de mi tiempo en combinar mis habilidades analíticas y de resolución de problemas con la construcción de webs.
 
 Mi experiencia en el ámbito comercial me ha permitido comprender el valor que una buena presencia digital puede aportar a una empresa y cómo la tecnología puede contribuir a mejorar la experiencia de los usuarios y alcanzar objetivos de negocio.
 
